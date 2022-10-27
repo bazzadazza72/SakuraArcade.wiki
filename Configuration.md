@@ -7,4 +7,4 @@ The main configuration file, **machconfig.cum** (yes, really), allows you to per
 When you have your Service Mode menu open (this can be done by pressing Ctrl+Alt+S when in a game or application), click Machine settings.
 
 ### Using a text editor
-The configuration file uses standard INI syntax, which means it can be edited in any text editor, such as Notepad.
+The configuration file uses standard INI syntax, meaning it can be edited in any text editor, such as Notepad.
