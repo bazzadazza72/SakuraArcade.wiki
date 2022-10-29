@@ -15,5 +15,5 @@
 [Error codes](https://github.com/bazzadazza72/SakuraArcade/wiki/Error-codes)
 
 [Recovering SakuraArcade](https://github.com/bazzadazza72/SakuraArcade/wiki/Recovering-SakuraArcade)
-- [Recreating the operator key](https://thesakuraproject.xyz)
-- [Reinstalling core files](https://thesakuraproject.xyz)
+- [Recreating the operator key](https://github.com/bazzadazza72/SakuraArcade/wiki/Recovering-SakuraArcade#recreating-the-operator-key)
+- [Reinstalling core files](https://github.com/bazzadazza72/SakuraArcade/wiki/Recovering-SakuraArcade#reinstalling-core-files)
