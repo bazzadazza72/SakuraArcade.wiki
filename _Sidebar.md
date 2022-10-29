@@ -12,7 +12,7 @@
 - [Configuration parameters](https://github.com/bazzadazza72/SakuraArcade/wiki/Configuration#configuration-parameters)
 
 ## Recovery
-[Error codes](https://thesakuraproject.xyz)
+[Error codes](https://github.com/bazzadazza72/SakuraArcade/wiki/Error-codes)
 
 [Recovering SakuraArcade](https://thesakuraproject.xyz)
 - [Recreating the operator key](https://thesakuraproject.xyz)
