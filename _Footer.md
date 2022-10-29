@@ -1,1 +1,1 @@
-Wiki made with ♥️ by [bazzadazza72](https://github.com/bazzadazza72)
+Wiki made with ♥️ by [bazzadazza72](https://github.com/bazzadazza72) - Spot any inconsistencies? Contact me at [baileyjcamp@gmail.com](mailto:baileyjcamp@gmail.com)
