@@ -1,15 +1,15 @@
 ## Installation
-[Using the installer](https://thesakuraproject.xyz)
+[Installer](https://thesakuraproject.xyz)
 
-[Using the command line](https://thesakuraproject.xyz)
+[Command line (manual)](https://thesakuraproject.xyz)
 
 [TouchJams](https://thesakuraproject.xyz)
 
 ## Configuration
-[Using the Service Mode GUI](https://thesakuraproject.xyz)
+[Using the Service Mode GUI](https://github.com/bazzadazza72/SakuraArcade/wiki/Configuration#using-the-service-mode-gui)
 
 [Using a text editor](https://thesakuraproject.xyz)
-- [Configuration parameters](https://thesakuraproject.xyz)
+- [Configuration parameters](https://github.com/bazzadazza72/SakuraArcade/wiki/Configuration#using-a-text-editor)
 
 ## Recovery
 [Error codes](https://thesakuraproject.xyz)
