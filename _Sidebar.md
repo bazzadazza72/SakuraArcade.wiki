@@ -3,6 +3,8 @@
 
 [Using the command line](https://thesakuraproject.xyz)
 
+[TouchJams](https://thesakuraproject.xyz)
+
 ## Configuration
 [Using the Service Mode GUI](https://thesakuraproject.xyz)
 
