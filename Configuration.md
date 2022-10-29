@@ -1,6 +1,6 @@
 The main configuration file, **machconfig.cum** (yes, really), allows you to personalize SakuraArcade to fit your needs.
 
-**Do not delete this file!** It will cause your machine to become inoperable and you will need to recover it by following [these instructions](https://github.com/bazzadazza72/SakuraArcade/wiki/Recovering-SakuraArcade).
+**Do not delete this file!** It will cause your machine to become inoperable and you will need to recover it by following [these instructions](https://github.com/bazzadazza72/SakuraArcade/wiki/Recovering-SakuraArcade#regenerating-the-configuration-file).
 
 ## Editing the configuration
 ### Using the Service Mode GUI
