@@ -8,8 +8,8 @@
 ## Configuration
 [Using the Service Mode GUI](https://github.com/bazzadazza72/SakuraArcade/wiki/Configuration#using-the-service-mode-gui)
 
-[Using a text editor](https://thesakuraproject.xyz)
-- [Configuration parameters](https://github.com/bazzadazza72/SakuraArcade/wiki/Configuration#using-a-text-editor)
+[Using a text editor](https://github.com/bazzadazza72/SakuraArcade/wiki/Configuration#using-a-text-editor)
+- [Configuration parameters](https://github.com/bazzadazza72/SakuraArcade/wiki/Configuration#configuration-parameters)
 
 ## Recovery
 [Error codes](https://thesakuraproject.xyz)
