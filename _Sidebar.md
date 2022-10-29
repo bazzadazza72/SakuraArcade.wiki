@@ -10,8 +10,7 @@
 - [Configuration parameters](https://thesakuraproject.xyz)
 
 ## Recovery
-[Error codes](https://thesakuraproject.xyz)
-
+[Error codes](https://thesakuraproject.xyz)<br>
 [Recovering SakuraArcade](https://thesakuraproject.xyz)
 - [Recreating the operator key](https://thesakuraproject.xyz)
 - [Reinstalling core files](https://thesakuraproject.xyz)
