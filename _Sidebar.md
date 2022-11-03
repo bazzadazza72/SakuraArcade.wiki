@@ -1,3 +1,4 @@
+### 
 ## Installation
 [Installer](https://github.com/bazzadazza72/SakuraArcade/wiki/Installation#using-the-installer)
 
@@ -18,3 +19,4 @@
 - [Recreating the operator key](https://github.com/bazzadazza72/SakuraArcade/wiki/Recovering-SakuraArcade#recreating-the-operator-key)
 - [Regenerating the configuration file](https://github.com/bazzadazza72/SakuraArcade/wiki/Recovering-SakuraArcade#regenerating-the-configuration-file)
 - [Reinstalling core files](https://github.com/bazzadazza72/SakuraArcade/wiki/Recovering-SakuraArcade#reinstalling-core-files)
+### 
