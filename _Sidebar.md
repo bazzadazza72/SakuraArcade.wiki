@@ -9,7 +9,7 @@
 
 [Adding game ROMs](https://github.com/bazzadazza72/SakuraArcade/wiki/Placeholder)
 
-[Diagnostics](https://github.com/bazzadazza72/SakuraArcade/wiki/Placeholder)
+[Diagnostics](https://github.com/bazzadazza72/SakuraArcade/wiki/Diagnostics)
 
 ## Configuration
 [Using the Service Mode GUI](https://github.com/bazzadazza72/SakuraArcade/wiki/Configuration#using-the-service-mode-gui)
