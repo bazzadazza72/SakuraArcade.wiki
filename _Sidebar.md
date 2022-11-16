@@ -13,9 +13,9 @@
 
 ## Using SakuraArcade
 
-[Adding game ROMs](https://github.com/bazzadazza72/SakuraArcade/wiki/Error-codes)
+[Adding game ROMs](https://github.com/bazzadazza72/SakuraArcade/wiki/Placeholder)
 
-[Diagnostics](https://github.com/bazzadazza72/SakuraArcade/wiki/Error-codes)
+[Diagnostics](https://github.com/bazzadazza72/SakuraArcade/wiki/Placeholder)
 
 
 
