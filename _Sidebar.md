@@ -11,7 +11,10 @@
 [Using a text editor](https://github.com/bazzadazza72/SakuraArcade/wiki/Configuration#using-a-text-editor)
 - [Configuration parameters](https://github.com/bazzadazza72/SakuraArcade/wiki/Configuration#configuration-parameters)
 
-## Usage
+## Using SakuraArcade
+
+[Adding game ROMs](https://github.com/bazzadazza72/SakuraArcade/wiki/Error-codes)
+
 [Diagnostics](https://github.com/bazzadazza72/SakuraArcade/wiki/Error-codes)
 
 
