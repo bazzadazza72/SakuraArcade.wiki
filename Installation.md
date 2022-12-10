@@ -1,4 +1,8 @@
-Test text.
+### Using the installer
+
+### Using the command line
+
+### Activating SakuraArcade
 
 ### TouchJams
 TouchJams is a piece of software that allows you to use your SakuraArcade machine as a jukebox.
