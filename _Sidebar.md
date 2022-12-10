@@ -6,6 +6,8 @@
 
 [Command line (manual)](https://github.com/bazzadazza72/SakuraArcade/wiki/Installation#using-the-command-line)
 
+[Activation](https://github.com/bazzadazza72/SakuraArcade/wiki/Installation#activating-sakuraarcade)
+
 [TouchJams](https://github.com/bazzadazza72/SakuraArcade/wiki/Installation#touchjams)
 
 ## Using SakuraArcade
