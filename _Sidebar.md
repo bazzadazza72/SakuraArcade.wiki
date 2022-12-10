@@ -1,3 +1,5 @@
+[Introduction](https://github.com/bazzadazza72/SakuraArcade/wiki/Home)
+
 ## Installation
 [Installer](https://github.com/bazzadazza72/SakuraArcade/wiki/Installation#using-the-installer)
 
