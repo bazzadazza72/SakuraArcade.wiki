@@ -6,15 +6,16 @@ This means that some or all of SakuraArcade's core files are corrupted or missin
 ### Error 101 - The configuration file could not be opened.
 This means the SakuraArcade configuration file is corrupted or missing. You will need to recover your machine by following [these instructions](https://github.com/bazzadazza72/SakuraArcade/wiki/Recovery#regenerating-the-configuration-file).
 
-### Error 102 - One or more devices cannot be opened.
-This means one or more of the devices that were installed in the system when you installed SakuraArcade either cannot be found or can't be used.
-When this error occurs, close the window and click Diagnostics. Click Full diagnostic test, making sure **Restart this machine after completion** is ticked.
+### Error 102 - One or more devices could not be opened.
+This means one or more of the devices that were installed in the system when you installed and configured SakuraArcade either cannot be found or can't be used.
+When this error occurs, close the window and click Diagnostics. Click Full diagnostic test, making sure **Restart machine after completion** is ticked.
 
 ### Error 200 - This installation of SakuraArcade is invalid. Please restart your machine.
 This means the activation key you entered when you installed SakuraArcade has been deactivated or is invalid. Send an email over to [placeholderemail@thesakuraproject.xyz](mailto:placeholderemail@thesakuraproject.xyz) and we'll check your activation status.
 
-### Error 201 - The operator key is not plugged in. Service Mode will be unavailable.
-This means the operator key you set up during installation is not plugged in or is invalid. The operator will need to be plugged in for SakuraArcade to open.
+### Error 201 - The operator key is not plugged in. Service Mode can't be opened.
+This means the operator key you set up during installation is not plugged in or is invalid. The operator key needs to be plugged in for Service Mode to open.
+When SakuraArcade opens and the key is not plugged in, the autostart application will launch.
 If plugging the key into a different computer doesn't work, you will need to recreate it. Follow [these instructions](https://github.com/bazzadazza72/SakuraArcade/wiki/Recovering-SakuraArcade#recreating-the-operator-key).
 
 ### Error 202 - The ROMs folder cannot be found.
