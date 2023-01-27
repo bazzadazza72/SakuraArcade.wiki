@@ -1,4 +1,5 @@
 ⚠️ **SAKURAARCADE OR ITS DEVELOPERS DO NOT CONDONE PIRACY** ⚠️
+
 You must source your games from your own hardware, by using a game dumper like [this one](https://github.com/sanni/cartreader).
 
 Supported systems
