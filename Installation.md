@@ -15,4 +15,5 @@ Please note that TouchJams is not compatible with Linux, and therefore can only 
 
 #### Support
 If you have issues with TouchJams, you can find the official documentation [here](https://www.touchjams.com/Download/Documents/all.pdf).
+
 If you have an issue that is not covered in the documentation, feel free to send a message over on the [Discord server](https://discord.gg/qFfM2qgkSs).
