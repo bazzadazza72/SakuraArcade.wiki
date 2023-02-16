@@ -15,4 +15,4 @@ If you need to submit an issue, you are required to include the full SakuraArcad
 
 3. Enter the `logs` directory and download the file called `systemlog.log`.
 
-4. Open an [issue](https://github.com/bazzadazza72/SakuraArcade/issues/new/choose), making sure to attach this file, by means of using [Pastebin](https://pastebin.com) or attaching it as a Google Drive or OneDrive link.
+4. Open an [issue](https://github.com/bazzadazza72/SakuraArcade/issues/new/choose), making sure to attach this file, by means of using GitHub's built-in file uploader, [Pastebin](https://pastebin.com) or attaching it as a Google Drive or OneDrive link.
