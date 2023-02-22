@@ -11,7 +11,7 @@ If you need to submit an issue, you are required to include the full SakuraArcad
 
 1. On a seperate computer, download a FTP client like WinSCP or FileZilla.
 
-2. Log into your SakuraArcade machine using its IP address (this can be found on the lower left of the Service Mode menu) or its hostname, which is usually `sakuraarcade-[last 5 characters of your product key]`, using `sakuraarcade` as the username and `sakuraarcade1234567890` as the password.
+2. Log into your SakuraArcade machine using its IP address (this can be found on the lower left of the Service Mode menu) or its hostname, which is usually `sakuraarcade-[last 5 characters of your product key]`, using `sakuraarcade` as the username and `sakuraarcade1234567890` as the password. If you can't open Service Mode, or the hostname isn't working, you can log into your router's administration panel and find the IP address that way.
 
 3. Enter the `logs` directory and download the file called `systemlog.log`.
 
