@@ -11,7 +11,7 @@ This means the SakuraArcade configuration file is corrupted or missing. You will
 
 ### Error 102 - One or more devices could not be opened.
 This means one or more of the devices that were installed in the system when you installed and configured SakuraArcade either cannot be found or can't be used.
-When this error occurs, close the window and click Diagnostics. Click Full diagnostic test, making sure **Restart machine after completion** is ticked.
+When this error occurs, close the window and click Diagnostics. Click Partial diagnostic test, making sure **Restart machine after completion** is ticked.
 
 ### Error 200 - This installation of SakuraArcade is invalid. Please restart your machine.
 This means the activation key you entered when you installed SakuraArcade has been deactivated or is invalid. Send an email over to [placeholderemail@thesakuraproject.xyz](mailto:placeholderemail@thesakuraproject.xyz) and we'll check your activation status.
