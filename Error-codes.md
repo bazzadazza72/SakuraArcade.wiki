@@ -4,7 +4,7 @@ When SakuraArcade encounters an error, it will display a code on the screen. Thi
 This means an unexpected bug in SakuraArcade's code has occurred. If the problem persists, open an [issue](https://github.com/bazzadazza72/SakuraArcade/issues/new/choose) including the full log file, which can be found at `C:\SakuraArcade\logs\systemlog.log` on Windows or `/var/log/sakuraarcade/systemlog.log` on Linux. See [Retrieving log files](https://github.com/bazzadazza72/SakuraArcade/wiki/Recovering-SakuraArcade#retrieving-log-files) if you're stumped.
 
 ### Error 100 - Core system files are corrupt.
-This means that some or all of SakuraArcade's core files are corrupted or missing. This error will appear before the boot manager when your machine is starting up. You will need to recover your machine by following [these instructions](https://github.com/bazzadazza72/SakuraArcade/wiki/Recovering-SakuraArcade#reinstalling-core-files).
+This means that some or all of SakuraArcade's core files are corrupted or missing. This error will appear before the boot manager when your machine is starting up. If this issue persists, you will need to recover your machine by following [these instructions](https://github.com/bazzadazza72/SakuraArcade/wiki/Recovering-SakuraArcade#reinstalling-core-files).
 
 ### Error 101 - The configuration file could not be opened.
 This means the SakuraArcade configuration file is corrupted or missing. You will need to recover your machine by following [these instructions](https://github.com/bazzadazza72/SakuraArcade/wiki/Recovery#regenerating-the-configuration-file).
