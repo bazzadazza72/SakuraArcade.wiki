@@ -12,7 +12,7 @@
 
 ## Using SakuraArcade
 
-[Adding game ROMs](https://github.com/bazzadazza72/SakuraArcade/wiki/Placeholder)
+[Adding game ROMs](https://github.com/bazzadazza72/SakuraArcade/wiki/Adding-game-ROMs)
 
 [Diagnostics](https://github.com/bazzadazza72/SakuraArcade/wiki/Diagnostics)
 
