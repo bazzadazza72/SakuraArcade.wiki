@@ -27,6 +27,5 @@ The full test does the following:
 - Runs a display test (requires interaction)
 - Performs a full hard disk test
 - Performs a full memory test (using Windows' built-in memory tester) 
-- Refreshes the device database
-*Please note that the full test may take several hours, depending on your machine's hardware.*
+- Refreshes the device database<br>*Please note that the full test may take several hours, depending on your machine's hardware.*
 
