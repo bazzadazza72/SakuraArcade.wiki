@@ -1,1 +1,1 @@
-Made with ♥️ by [bazzadazza72](https://github.com/bazzadazza72) - Spot any inconsistencies? Contact me at [baileyjcamp@gmail.com](https://youtube.com/watch?v=dQw4w9WgXcQ)!
+Made with ♥️ by [bazzadazza72](https://github.com/bazzadazza72) - Spot any inconsistencies? Contact me at [Your Mom](https://youtube.com/watch?v=dQw4w9WgXcQ)!
